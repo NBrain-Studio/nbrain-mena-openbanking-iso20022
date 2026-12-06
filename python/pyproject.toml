@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nbrain-mena-openbanking"
+version = "1.0.0"
+description = "MENA Open Banking & Instant Payment ISO 20022 Clearing SDK (Saudi SAMA SARIE, UAE CBUAE Aani, Egypt CBE InstaPay, pacs.008 & camt.053) by NBrain."
+readme = "../README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "Eng. Nadeem Mohamed Badr El-Din", email = "hi@nadeembadr.com"}]

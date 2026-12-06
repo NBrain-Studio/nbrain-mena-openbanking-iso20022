@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.NBrain-Studio/nbrain-mena-openbanking-iso20022",
+  "description": "MENA Open Banking & ISO 20022 SDK: SAMA FAPI/SARIE, UAE Aani, InstaPay & camt.053",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/NBrain-Studio/nbrain-mena-openbanking-iso20022",
+    "source": "github"
+  },
+  "websiteUrl": "https://nbrain-studio.github.io/nbrain-mena-openbanking-iso20022/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://nbra.in/mcp"
+    }
+  ]
+}

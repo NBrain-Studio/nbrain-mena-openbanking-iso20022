@@ -1,0 +1,7 @@
+{
+  "name": "nbrain-mena-openbanking",
+  "version": "1.0.0",
+  "description": "MENA Open Banking & Instant Payment ISO 20022 Clearing SDK by NBrain",
+  "main": "nbrain-mena-openbanking.js",
+  "license": "MIT"
+}

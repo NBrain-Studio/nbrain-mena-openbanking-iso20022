@@ -1,0 +1,10 @@
+const assert = require("assert");
+const OB = require("./nbrain-mena-openbanking.js");
+assert.strictEqual(OB.validateInstapayTransfer("nadeem.badr@instapay", "12500.50").valid, true);
+assert.strictEqual(OB.validateInstapayTransfer("nadeem.badr@instapay", "85000.00").valid, false);
+assert.strictEqual(OB.validateUaeAaniTransfer("+971501234567", "4500.00").valid, true);
+const goodHdr = Buffer.from(JSON.stringify({ alg: "PS256", kid: "sama-tpp-key-1" })).toString("base64url");
+const badHdr = Buffer.from(JSON.stringify({ alg: "HS256", kid: "k1" })).toString("base64url");
+assert.strictEqual(OB.auditSamaFapiConsent(["ReadAccountsBasic", "ReadBalances"], `${goodHdr}..sig`, "2027-01-01T00:00:00Z").compliant, true);
+assert.strictEqual(OB.auditSamaFapiConsent(["ReadAccountsBasic"], `${badHdr}..sig`, "2027-01-01T00:00:00Z").compliant, false);
+console.log("JS_OPENBANKING_PARITY_OK");

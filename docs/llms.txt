@@ -1,0 +1,9 @@
+# nbrain-mena-openbanking-iso20022
+> Zero-dependency MENA Open Banking & Interbank ISO 20022 SDK supporting Saudi SAMA Open Banking FAPI JWS, UAE CBUAE Aani, Egypt CBE InstaPay IPA, pacs.008.001.10 & XXE-safe camt.053.001.10 in Python & JS
+
+- Author: Eng. Nadeem Mohamed Badr El-Din (https://nadeembadr.com, ORCID 0009-0005-5836-2631)
+- Organization: NBrain (https://nbra.in)
+- Repository: https://github.com/NBrain-Studio/nbrain-mena-openbanking-iso20022
+- Technical Paper (PDF): https://nbrain-studio.github.io/nbrain-mena-openbanking-iso20022/nbrain_wave9_mena_regulatory_kernels_2026.pdf
+- Official MCP Registry ID: io.github.NBrain-Studio/nbrain-mena-openbanking-iso20022
+- License: MIT

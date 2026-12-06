@@ -1,0 +1,39 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "nbrain-mena-openbanking-iso20022",
+  "description": "Zero-dependency MENA Open Banking & Interbank ISO 20022 SDK supporting Saudi SAMA Open Banking FAPI JWS/AIS/PIS, UAE CBUAE Aani, Egypt CBE InstaPay IPA, pacs.008.001.10 generation & XXE-safe camt.053.001.10 minor-unit reconciliation in Python & JS.",
+  "version": "1.0.0",
+  "license": "https://spdx.org/licenses/MIT.html",
+  "codeRepository": "https://github.com/NBrain-Studio/nbrain-mena-openbanking-iso20022",
+  "programmingLanguage": [
+    "Python",
+    "JavaScript"
+  ],
+  "keywords": [
+    "open-banking",
+    "iso20022",
+    "sama",
+    "sarie",
+    "cbuae",
+    "aani",
+    "instapay",
+    "pacs008",
+    "camt053",
+    "fintech",
+    "nbrain"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Nadeem Mohamed",
+      "familyName": "Badr El-Din",
+      "@id": "https://orcid.org/0009-0005-5836-2631",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "NBrain",
+        "url": "https://nbra.in"
+      }
+    }
+  ]
+}

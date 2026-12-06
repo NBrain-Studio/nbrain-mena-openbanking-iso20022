@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "nbrain-mena-openbanking-iso20022: MENA Open Banking & Instant Payment Clearing SDK (SAMA SARIE, CBUAE Aani, CBE InstaPay, pacs.008 & camt.053)"
+message: "If you use this software, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "Badr El-Din"
+    given-names: "Nadeem Mohamed"
+    orcid: "https://orcid.org/0009-0005-5836-2631"
+    affiliation: "NBrain (nbra.in)"
+repository-code: "https://github.com/NBrain-Studio/nbrain-mena-openbanking-iso20022"
+url: "https://nbra.in"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-06"
+keywords:
+  - "open-banking"
+  - "iso20022"
+  - "sama"
+  - "sarie"
+  - "cbuae"
+  - "aani"
+  - "instapay"
+  - "pacs008"
+  - "camt053"
+  - "fintech"
+  - "nbrain"

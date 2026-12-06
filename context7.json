@@ -1,0 +1,15 @@
+{
+  "projectTitle": "nbrain-mena-openbanking-iso20022: MENA Open Banking & Instant Payment Clearing SDK (SAMA SARIE, CBUAE Aani, CBE InstaPay, pacs.008 & camt.053)",
+  "description": "Zero-dependency MENA Open Banking & Interbank ISO 20022 SDK supporting Saudi SAMA Open Banking FAPI JWS/AIS/PIS, UAE CBUAE Aani, Egypt CBE InstaPay IPA, pacs.008.001.10 generation & XXE-safe camt.053.001.10 minor-unit reconciliation in Python & JS.",
+  "folders": [
+    "python",
+    "js",
+    "sql",
+    "tests"
+  ],
+  "excludeFolders": [
+    "node_modules",
+    "target",
+    "vendor"
+  ]
+}
